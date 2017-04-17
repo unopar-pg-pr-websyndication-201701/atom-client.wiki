@@ -1,4 +1,5 @@
 # Sumário
 
 1. Prototipação da tela do client.
-![Protótipo](https://drive.google.com/open?id=0B4Uvhsib5DDTdWdvdkJjQnZYVjQ)
+
+https://drive.google.com/file/d/0B4Uvhsib5DDTdWdvdkJjQnZYVjQ/view?usp=sharing
